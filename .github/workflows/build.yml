@@ -29,7 +29,7 @@ jobs:
           gradle-version: 8.14.3
       - name: Compilar
         working-directory: proyecto
-        run: gradle build --no-daemon
+        run: gradle build --no-daemon -Pneo_version=21.8.9 
       - name: Publicar en Releases
         uses: softprops/action-gh-release@v2
         with:
